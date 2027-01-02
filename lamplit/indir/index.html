@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Lamplit: çiftler için sorular, oyunlar ve gizli görevler</title>
+<meta name="description" content="Her gün ikinize aynı soru, her birinize ayrı bir gizli görev ve birlikte oynanan oyunlar. iPhone için App Store'da.">
+<meta name="apple-itunes-app" content="app-id=6853736923">
+<meta name="theme-color" content="#1b1a4b">
+<meta property="og:title" content="Lamplit: iki telefon, tek ev">
+<meta property="og:description" content="Çiftler için sorular, oyunlar ve gizli görevler.">
+<meta property="og:image" content="https://xaneia0.github.io/lamplit/indir/ev.jpg">
+<link rel="preload" href="bric.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Bric;src:url(bric.woff2) format("woff2");font-display:swap}
+@font-face{font-family:Inst;src:url(inst.woff2) format("woff2");font-display:swap}
+*{box-sizing:border-box;margin:0}
+body{background:#1b1a4b;color:#fff6e2;font:17px/1.45 Inst,-apple-system,sans-serif;-webkit-text-size-adjust:100%}
+main{max-width:480px;margin:0 auto;padding-bottom:calc(132px + env(safe-area-inset-bottom))}
+.ev{display:block;width:100%;height:auto;aspect-ratio:100/68;object-position:50% 20%;object-fit:cover}
+.ic{padding:22px 22px 0}
+h1{font:700 36px/1.06 Bric,sans-serif;letter-spacing:-.02em;text-wrap:balance}
+.alt{margin-top:10px;color:#d6d3f5}
+ul{list-style:none;padding:0;margin-top:22px;display:grid;gap:10px}
+li{padding:14px 16px;border-radius:16px;color:#1b1a4b}
+li b{display:block;font:700 19px/1.2 Bric,sans-serif}
+li:nth-child(1){background:#ffe3a1}li:nth-child(2){background:#bfe9d0}li:nth-child(3){background:#ffc6b8}
+.not{margin-top:18px;font-size:14px;color:#b9b6e2}
+.not a{color:inherit}
+.alt-bar{position:fixed;inset:auto 0 0;background:#12113a;padding:14px 22px calc(14px + env(safe-area-inset-bottom))}
+.alt-bar div{max-width:436px;margin:0 auto}
+.indir{display:flex;align-items:center;justify-content:center;gap:12px;min-height:60px;border-radius:18px;background:#ffbd45;color:#1b1a4b;font:700 21px/1 Bric,sans-serif;text-decoration:none}
+.indir img{width:36px;height:36px;border-radius:9px}
+.indir:active{background:#f0a928}
+.indir:focus-visible{outline:3px solid #fff6e2;outline-offset:3px}
+.alt-bar p{margin-top:8px;text-align:center;font-size:13px;color:#b9b6e2}
+</style>
+</head>
+<body>
+<main>
+<img class="ev" src="ev.jpg" width="1000" height="782" alt="Aynı evin iki penceresinden telefonlarına bakıp gülen bir çift">
+<div class="ic">
+<h1 id="b">İki telefon, tek ev</h1>
+<p class="alt" id="a">Çiftler için sorular, oyunlar ve gizli görevler.</p>
+<ul>
+<li><b>Aynı soru, iki cevap</b>Onunkini ancak sen de yazınca görürsün.</li>
+<li><b>Sana özel gizli görev</b>Çaktırmadan yaparsan puan senin, yakalanırsan onun.</li>
+<li><b>Birlikte oynanan oyunlar</b>Aynı koltukta ya da ayrı şehirlerde.</li>
+</ul>
+<p class="not"><a href="../gizlilik.html">Gizlilik</a> ve <a href="../kosullar.html">kullanım koşulları</a></p>
+</div>
+</main>
+<div class="alt-bar"><div>
+<a class="indir" id="i" href="https://apps.apple.com/tr/app/id6853736923?l=tr"><img src="logo.png" alt="">App Store’dan indir</a>
+<p>İndirmesi ücretsiz, uygulama içi satın alma var.</p>
+</div></div>
+<script>
+// Reklamdan gelen kişi, tıkladığı reklamın devamını görsün.
+var M={
+g1:["Bugünkü gizli görevin hazır","İndir, eşleş, kartını aç. Ne olduğunu sadece sen göreceksin."],
+g2:["Cevabı hazır, sıra sende","Sen de yazınca ikisi birden açılır."],
+g3:["Sen seç, doğrusunu o söylesin","Birbirinizi ne kadar tanıdığınız birkaç soruda ortaya çıkar."],
+g4:["Evde sessizlik, telefonda savaş","Çiftlere özel oyunlar, gizli görevler ve sorular."],
+g5:["Aynı koltuk, bu kez birlikte","Beş dakikalık bir oyun yetiyor."],
+v1:["Gizli görev: onu esnet","Her gün yeni bir görev gelir. Yakalanırsan puan onun."],
+v2:["Sen de cevapla, açılsın","Onun cevabını ancak sen de yazınca görürsün."],
+v3:["Kim daha çok? Aynı anda seçin","Üçten geri sayın, ikiniz birden seçin."],
+v4:["Aranızda kilometreler var, ev aynı","Uzaktayken de aynı anda, birlikte oynayın."]
+};
+var m=M[new URLSearchParams(location.search).get("k")];
+if(m){document.getElementById("b").textContent=m[0];document.getElementById("a").textContent=m[1]}
+</script>
+</body>
+</html>
